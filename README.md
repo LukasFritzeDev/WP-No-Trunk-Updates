@@ -19,20 +19,14 @@ This helps avoid accidental upgrades of in-development plugins through the norma
 
 ## Installation
 
-### Option 1: Install from the WordPress plugin repository:
-
-1. In WordPress admin, go to Plugins > Add Plugin.
-2. Search for "No Trunk Updates".
-3. Click "Install Now", then activate the plugin.
-
-### Option 2: Use WP-CLI
+### Option 1: Use WP-CLI
 
 1. Run
    ```bash
-   wp plugin install --activate no-trunk-updates
+   wp plugin install --activate https://github.com/LukasFritzeDev/WP-No-Trunk-Updates/releases/download/v0.1/no-trunk-updates.zip
    ```
 
-### Option 3: Install from ZIP:
+### Option 2: Install from ZIP:
 
 1. Download the latest release from [releases](https://github.com/LukasFritzeDev/WP-No-Trunk-Updates/releases).
 2. In WordPress admin, go to Plugins > Add Plugin > Upload Plugin.
